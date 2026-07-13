@@ -1,7 +1,7 @@
 <h1 align="center">Hey there! I'm Aman Saleem 👋</h1>
 
 <p align="center">
-  <b>Full Stack Developer · Backend Enthusiast · DevOps Learner</b>
+  <b>Full Stack Developer · Backend Enthusiast · DSA · DevOps Learner</b>
 </p>
 
 <p align="center">
