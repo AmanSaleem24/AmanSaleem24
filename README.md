@@ -136,11 +136,11 @@ ClipFlow
 
 ---
 
-#### 🥉 LinkVault — URL Management & Analytics `🚧 In Progress`
+#### 🥉 [LinkVault](https://github.com/AmanSaleem24/linkVault) — URL Shortener, Analytics & Billing Platform
 
-> A backend-heavy URL shortener & analytics platform showcasing **Redis caching**, **rate limiting**, **QR code generation**, and **analytics dashboards**. Demonstrates system design with **PostgreSQL**, **Prisma**, and **Auth.js**.
+> Full-stack URL shortener with click analytics, UTM tracking, and a Razorpay subscription tier. Features a **cache-first redirect engine** (Redis + Postgres fallback) hitting sub-10ms latency, a **non-blocking analytics pipeline** logging 6 dimensions per click via Next.js `after()` with zero added redirect latency, a **collision-resistant slug generator** (~78B combinations) with automatic retry under namespace pressure, and a **four-tier sliding-window rate limiter** with fail-open fallback. Razorpay subscriptions run on idempotent webhook processing and JWT-based role gating, backed by 13 Vitest unit tests.
 
-`Next.js` `TypeScript` `PostgreSQL` `Redis` `Prisma` `Auth.js` `Cloudflare R2`
+`Next.js` `TypeScript` `PostgreSQL` `Redis` `Prisma` `Auth.js` `Razorpay` `Vitest`
 
 ---
 
